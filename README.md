@@ -1,6 +1,6 @@
 # Hello 👋
 
-I'm Jo Turk (She / Her), I work with media, network-transports and real-time, and help maintain a few open-source libraries.
+I'm Jo Turk, I work with media, network-transports and real-time, and help maintain a few open-source libraries.
 
 [blog](https://joturk.net) · [github](https://github.com/JoTurk) · [bluesky](https://bsky.app/profile/joturk.net) · [linkedin](https://www.linkedin.com/in/joturk/) · [email](mailto:jo@joturk.net)
 
